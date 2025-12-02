@@ -1,0 +1,15 @@
+[
+    {
+        "id":1,
+        "name":"pjone",
+        "price":14500
+    },{
+        "id":2,
+        "name":"watch",
+        "price":340
+    },{
+        "id":3,
+        "name":"laptop",
+        "price":20000
+    }
+]

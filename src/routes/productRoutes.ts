@@ -1,4 +1,5 @@
 import { IncomingMessage, ServerResponse } from "http";
+import { productController } from "../controller/product.controller";
 
 export const productRoutes=(req:IncomingMessage,res:ServerResponse)=>{
     // console.log(req.url);
@@ -11,7 +12,7 @@ export const productRoutes=(req:IncomingMessage,res:ServerResponse)=>{
         res.writeHead(200,{"content-type":"application/json"})
         res.end(JSON.stringify({message:"send data from server"}))
     }else if(url?.startsWith("/products")){
-        console.log("paise data");
+        productController(req,res)
     }
     else{
         res.writeHead(404,{"content-type":"application/json"})
