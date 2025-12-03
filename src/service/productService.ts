@@ -9,8 +9,10 @@ export function readProduct(){
     
 //    console.log(JSON.parse(data));
 return JSON.parse(data);
+}
 
-   
+export function writeProduct(product:any){
+    fs.writeFileSync(filePath,product)
 }
 
 // readProduct()
